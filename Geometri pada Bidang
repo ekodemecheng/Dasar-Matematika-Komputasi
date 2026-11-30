@@ -1,5 +1,7 @@
 >> % Geometri Pada Bidang
 >> % Pahami tentang vektor yaitu besaran yang memiliki nilai dan arah
+
+% Membuat vektor u
 >> % Vektor u
 >> subplot (311)
 >> Po = [2 6]; % titik pangkal vektor
@@ -7,4 +9,16 @@
 >> quiver(Po(1), Po(2), u(1), u(2), 0, 'LineWidth', 1.5, 'MaxHeadSize', 0.5)
 title('Vektor u')
 grid on
->> % quiver(x, y, u, v, 0); Angka 0 di akhir sangat penting
+
+% Membuat vektor v
+>> % Vektor v
+>> subplot (311)
+>> Po = [2 6]; % titik pangkal vektor
+>> u = [-2 2]; % koordinat vektor
+>> quiver(Po(1), Po(2), u(1), u(2), 0, 'LineWidth', 1.5, 'MaxHeadSize', 0.5)
+title('Vektor u')
+grid on
+
+% Po(1) dan Po(2) mengambil elemen ke-1 (2) dan ke-2 (6) dari titik pangkal Po.
+% v(1) dan v(2) mengambil komponen $x$ (-2) dan komponen $y$ (2) dari vektor v, sehingga panah bergerak ke kiri sejauh 2 dan ke atas sejauh 2 (ujung panah berakhir di titik $(0, 8)$).
+% quiver(x, y, u, v, 0); Angka 0 di akhir sangat penting
