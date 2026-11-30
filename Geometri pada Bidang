@@ -19,6 +19,18 @@ grid on
 title('Vektor u')
 grid on
 
+% Membuat vektor w
+>> % Vektor w = u + v
+subplot(313)
+w = u + v % hasil penjumlahan: [1 2] + [-2 2] = [-1 4]
+quiver(Po(1), Po(2), w(1), w(2), 0, 'r', 'LineWidth', 1.5, 'MaxHeadSize', 0.5)
+title('Vektor w')
+grid on
+
+w =
+
+    -1     4
+
 % Po(1) dan Po(2) mengambil elemen ke-1 (2) dan ke-2 (6) dari titik pangkal Po.
-% v(1) dan v(2) mengambil komponen $x$ (-2) dan komponen $y$ (2) dari vektor v, sehingga panah bergerak ke kiri sejauh 2 dan ke atas sejauh 2 (ujung panah berakhir di titik $(0, 8)$).
+% v(1) dan v(2) mengambil komponen sumbu x (-2) dan komponen sumbu y (2) dari vektor v, sehingga panah bergerak ke kiri sejauh 2 dan ke atas sejauh 2 (ujung panah berakhir di titik $(0, 8)$).
 % quiver(x, y, u, v, 0); Angka 0 di akhir sangat penting
