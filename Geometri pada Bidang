@@ -1,0 +1,10 @@
+>> % Geometri Pada Bidang
+>> % Pahami tentang vektor yaitu besaran yang memiliki nilai dan arah
+>> % Vektor u
+>> subplot (311)
+>> Po = [2 6]; % titik pangkal vektor
+>> u = [1 2]; % koordinat vektor
+>> quiver(Po(1), Po(2), u(1), u(2), 0, 'LineWidth', 1.5, 'MaxHeadSize', 0.5)
+title('Vektor u')
+grid on
+>> % quiver(x, y, u, v, 0); Angka 0 di akhir sangat penting
